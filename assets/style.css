@@ -1,0 +1,86 @@
+:root {
+  --text: #1f2328;
+  --muted: #5b636e;
+  --accent: #1d4e89;
+  --line: #e3e6ea;
+  --bg: #ffffff;
+  --soft: #f6f8fa;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.65;
+  font-size: 18px;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+header {
+  border-bottom: 1px solid var(--line);
+  background: var(--bg);
+}
+.nav {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 18px 24px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+.nav .site-name { font-size: 1.2rem; font-weight: bold; color: var(--text); }
+.nav ul {
+  list-style: none; margin: 0; padding: 0;
+  display: flex; flex-wrap: wrap; gap: 20px;
+  font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  font-size: 0.95rem;
+}
+.nav a.active { font-weight: 600; border-bottom: 2px solid var(--accent); }
+
+main { max-width: 860px; margin: 0 auto; padding: 36px 24px 60px; }
+h1 { font-size: 2rem; margin: 0 0 4px; }
+h2 { font-size: 1.35rem; margin-top: 2.2rem; border-bottom: 1px solid var(--line); padding-bottom: 4px; }
+h3 { font-size: 1.1rem; margin-bottom: 4px; }
+.muted { color: var(--muted); }
+
+.profile { display: flex; gap: 32px; align-items: flex-start; flex-wrap: wrap; }
+.profile img {
+  width: 200px; height: 240px; object-fit: cover;
+  border-radius: 6px; border: 1px solid var(--line); background: var(--soft);
+}
+.profile .info { flex: 1; min-width: 260px; }
+.subtitle { color: var(--muted); margin: 0 0 16px; font-size: 1.05rem; }
+.links {
+  display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px;
+  font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 0.9rem;
+}
+.links a { border: 1px solid var(--line); border-radius: 4px; padding: 4px 10px; background: var(--soft); }
+
+.pubs { padding-left: 1.4rem; }
+.pubs li { margin-bottom: 14px; }
+.pubs .title { font-weight: bold; }
+.pubs .venue { font-style: italic; }
+.tag {
+  font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  font-size: 0.78rem; border: 1px solid var(--line); border-radius: 3px;
+  padding: 1px 6px; margin-left: 4px;
+}
+
+.course { margin-bottom: 18px; }
+.box { background: var(--soft); border: 1px solid var(--line); border-radius: 6px; padding: 14px 18px; }
+
+footer {
+  border-top: 1px solid var(--line);
+  text-align: center; padding: 20px;
+  color: var(--muted); font-size: 0.85rem;
+  font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+}
+
+@media (max-width: 600px) {
+  body { font-size: 17px; }
+  .profile img { width: 100%; height: auto; max-width: 260px; }
+}

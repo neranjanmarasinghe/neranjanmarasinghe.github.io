@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Dr. Your Name</title>
+  <meta name="claude:search" content="A personal academic website for a mathematics professor, with pages for a bio, research, publications, teaching and CV. Clean serif layout with a photo, news list and contact box, and math formulas rendered with MathJax. Similar to a faculty homepage.">
+  <meta name="description" content="Dr. Your Name, mathematician. Research, publications, teaching and CV.">
+  <link rel="stylesheet" href="assets/style.css">
+  <!-- MathJax: lets you write math like $e^{i\pi}+1=0$ anywhere on the page -->
+  <script>window.MathJax = { tex: { inlineMath: [['$','$'], ['\\(','\\)']] } };</script>
+  <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <a class="site-name" href="index.html">Dr. Your Name</a>
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="research.html">Research</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="teaching.html">Teaching</a></li>
+        <li><a href="cv.html">CV</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <div class="profile">
+      <img src="assets/photo.jpg" alt="Photo of Dr. Your Name">
+      <div class="info">
+        <h1>Dr. Your Name</h1>
+        <p class="subtitle">Associate Professor of Mathematics<br>Department of Mathematics, Your University</p>
+        <p>I work in <strong>[your field, e.g. analytic number theory]</strong>, with a focus on
+        <strong>[topic 1]</strong> and <strong>[topic 2]</strong>. Before joining Your University, I was a
+        postdoctoral fellow at [Institution] and received my PhD from [University] in [Year].</p>
+        <p>I am happy to hear from prospective graduate students interested in [area].</p>
+        <div class="links">
+          <a href="mailto:you@university.edu">Email</a>
+          <a href="https://scholar.google.com/">Google Scholar</a>
+          <a href="https://arxiv.org/">arXiv</a>
+          <a href="https://orcid.org/">ORCID</a>
+          <a href="https://mathscinet.ams.org/">MathSciNet</a>
+          <a href="cv.pdf">CV (PDF)</a>
+        </div>
+      </div>
+    </div>
+
+    <h2>News</h2>
+    <ul>
+      <li><strong>Dec 2026:</strong> New preprint on [topic] posted to arXiv.</li>
+      <li><strong>Oct 2026:</strong> Invited talk at [Conference / Seminar].</li>
+      <li><strong>Sep 2026:</strong> Teaching [Course name] this semester.</li>
+    </ul>
+
+    <h2>Contact</h2>
+    <div class="box">
+      <strong>Office:</strong> Room [000], [Building name]<br>
+      <strong>Email:</strong> you [at] university [dot] edu<br>
+      <strong>Office hours:</strong> Tuesdays and Thursdays, 2&ndash;3 pm, or by appointment<br>
+      <strong>Mail:</strong> Department of Mathematics, Your University, City, Country
+    </div>
+  </main>
+  <footer>&copy; 2026 Dr. Your Name &middot; Last updated December 2026</footer>
+</body>
+</html>
